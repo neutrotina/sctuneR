@@ -1,0 +1,21 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+
+# Local configuration and credentials
+.Renviron
+.Rprofile
+
+# RStudio
+.Rproj.user/
+
+# Package build and check outputs
+*.tar.gz
+*.Rcheck/
+
+# Operating-system files
+.DS_Store
+
+# BIG_CNV-specific tests retained locally
+/tests/legacy/

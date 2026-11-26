@@ -1,0 +1,24 @@
+Package: sctuneR
+Title: Assess Single-Cell Clustering Parameters
+Version: 0.0.0.9000
+Authors@R: person(
+    given = "Tina",
+    family = "NeutroTina",
+    email = "neutrotina@proton.me",
+    role = c("aut", "cre"))
+Description: Tools for comparing single-cell clustering solutions,
+    visualising cluster overlaps across resolutions, and tracing
+    selected cells through clustering trees.
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Suggests:
+    Matrix,
+    Seurat,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Imports:
+    ggplot2,
+    grid,
+    igraph

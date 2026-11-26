@@ -1,0 +1,21 @@
+# Column names evaluated by ggplot2 within plot data.
+utils::globalVariables(c(
+  "anchor_cluster",
+  "change_type",
+  "cluster",
+  "from_step",
+  "from_y",
+  "n_cells",
+  "plot_y",
+  "resolution_label",
+  "step",
+  "target_fraction",
+  "to_step",
+  "to_y",
+  "trace_cells",
+  "wedge_id",
+  "x",
+  "xend",
+  "y",
+  "yend"
+))
